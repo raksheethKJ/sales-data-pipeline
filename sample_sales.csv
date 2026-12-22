@@ -1,0 +1,7 @@
+order_id,order_date,product,quantity,price
+1001,2026-01-05,keyboard,2,750
+1002,2026-01-06,mouse,5,300
+1003,2026-01-07,monitor,1,8500
+1003,2026-01-07,monitor,1,8500
+1004,2026-13-01,mouse,1,300
+1005,2026-01-09,keyboard,-1,750
